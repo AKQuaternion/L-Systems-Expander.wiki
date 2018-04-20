@@ -6,5 +6,18 @@
 [Writing useful GitHub issues](https://upthemes.com/blog/2014/02/writing-useful-github-issues/) See the links at the bottom for more on this topic.
 
 # C++ Coding Standards
-Follow the [ISO C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md), except
-identifiers use `camelCase`, and user defined classes start with capital letters.
+In general, we try to follow the [ISO C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md). Notable exceptions include
+* Identifiers use `camelCase`
+* User defined classes start with capital letters
+* Member variables start with an underscore
+
+In particular:
+Each class or will be implemented in a separate .cpp/.hpp file. All member functions will be defined in the .cpp file. (If profiling ever indicates we need inline functions, this rule may be revisited.)
+
+It is permitted to put an entire class hierarchy in one set of .cpp/.hpp files, but derived classes may also be placed in separate files.
+
+We use LLVM coding standards for include file order:
+1. Main Module Header
+2. Local/Private Headers
+3. System #includes
+and each category should be sorted lexicographically by the full path.
