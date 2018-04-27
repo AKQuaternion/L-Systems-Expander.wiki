@@ -5,6 +5,8 @@
 
 [Writing useful GitHub issues](https://upthemes.com/blog/2014/02/writing-useful-github-issues/) See the links at the bottom for more on this topic.
 
+We follow the [OneFlow branching and workflow model](http://endoflineblog.com/oneflow-a-git-branching-model-and-workflow)
+
 # C++ Coding Standards
 In general, we try to follow the [ISO C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md). Notable exceptions include
 * Identifiers use `camelCase`
@@ -12,7 +14,7 @@ In general, we try to follow the [ISO C++ Core Guidelines](https://github.com/is
 * Member variables start with an underscore
 
 In particular:
-Each class or will be implemented in a separate .cpp/.hpp file. All member functions will be defined in the .cpp file. (If profiling ever indicates we need inline functions, this rule may be revisited.)
+Each class will be implemented in a separate .cpp/.hpp file. All member functions will be defined in the .cpp file. (If profiling ever indicates we need inline functions, this rule may be revisited.)
 
 It is permitted to put an entire class hierarchy in one set of .cpp/.hpp files, but derived classes may also be placed in separate files.
 
