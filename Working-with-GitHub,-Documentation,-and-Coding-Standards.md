@@ -7,6 +7,8 @@
 
 We follow the [OneFlow branching and workflow model](http://endoflineblog.com/oneflow-a-git-branching-model-and-workflow). For feature branches, we use any of options 1, 2, or 3, depending on judgement of how we want the history to look. Note that option 1 requires no rebase if there have been no intervening commits to master.
 
+We use [Semantic Versioning 2.0.0](https://semver.org/) although we are not yet past the 0.x.y stage.
+
 # C++ Coding Standards
 In general, we try to follow the [ISO C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md). Notable exceptions include
 * Identifiers use `camelCase`
